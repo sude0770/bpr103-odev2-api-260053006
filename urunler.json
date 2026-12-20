@@ -1,0 +1,884 @@
+[
+  {
+    "id": 1,
+    "ad": "Espresso",
+    "kategori": "sicak-kahveler",
+    "fiyat": 65,
+    "aciklama": "Yoğun aromalı tek shot.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 2,
+    "ad": "Double Espresso",
+    "kategori": "sicak-kahveler",
+    "fiyat": 75,
+    "aciklama": "İki shot espresso.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 3,
+    "ad": "Americano",
+    "kategori": "sicak-kahveler",
+    "fiyat": 85,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 4,
+    "ad": "Filtre Kahve",
+    "kategori": "sicak-kahveler",
+    "fiyat": 100,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 5,
+    "ad": "Flat White",
+    "kategori": "sicak-kahveler",
+    "fiyat": 110,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 6,
+    "ad": "Cappuccino",
+    "kategori": "sicak-kahveler",
+    "fiyat": 120,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 7,
+    "ad": "Latte",
+    "kategori": "sicak-kahveler",
+    "fiyat": 130,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 8,
+    "ad": "Mocha",
+    "kategori": "sicak-kahveler",
+    "fiyat": 140,
+    "aciklama": "Espresso, süt ve çikolata.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 9,
+    "ad": "White Mocha",
+    "kategori": "sicak-kahveler",
+    "fiyat": 155,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 10,
+    "ad": "Ice Americano",
+    "kategori": "soguk-kahveler",
+    "fiyat": 85,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 11,
+    "ad": "Ice Latte",
+    "kategori": "soguk-kahveler",
+    "fiyat": 95,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 12,
+    "ad": "Ice Mocha",
+    "kategori": "soguk-kahveler",
+    "fiyat": 105,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 13,
+    "ad": "Cold Brew",
+    "kategori": "soguk-kahveler",
+    "fiyat": 115,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 14,
+    "ad": "Vanilyalı Cold Brew",
+    "kategori": "soguk-kahveler",
+    "fiyat": 130,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 15,
+    "ad": "Karamelli Frappe",
+    "kategori": "soguk-kahveler",
+    "fiyat": 140,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 16,
+    "ad": "Çikolatalı Frappe",
+    "kategori": "soguk-kahveler",
+    "fiyat": 150,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 17,
+    "ad": "Affogato",
+    "kategori": "soguk-kahveler",
+    "fiyat": 160,
+    "aciklama": "Vanilyalı dondurma üzerine sıcak espresso.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 18,
+    "ad": "Türk Çayı",
+    "kategori": "caylar",
+    "fiyat": 105,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 19,
+    "ad": "Yeşil Çay",
+    "kategori": "caylar",
+    "fiyat": 115,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 20,
+    "ad": "Adaçayı",
+    "kategori": "caylar",
+    "fiyat": 125,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 21,
+    "ad": "Ihlamur",
+    "kategori": "caylar",
+    "fiyat": 135,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 22,
+    "ad": "Papatya Çayı",
+    "kategori": "caylar",
+    "fiyat": 145,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 23,
+    "ad": "Nane Limon",
+    "kategori": "caylar",
+    "fiyat": 160,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 24,
+    "ad": "Chai Latte",
+    "kategori": "caylar",
+    "fiyat": 170,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 25,
+    "ad": "Buzlu Şeftali Çayı",
+    "kategori": "caylar",
+    "fiyat": 180,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 26,
+    "ad": "Limonata",
+    "kategori": "serinleticiler",
+    "fiyat": 120,
+    "aciklama": "Taze limon ve buz.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 27,
+    "ad": "Çilekli Limonata",
+    "kategori": "serinleticiler",
+    "fiyat": 135,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 28,
+    "ad": "Naneli Limonata",
+    "kategori": "serinleticiler",
+    "fiyat": 145,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 29,
+    "ad": "Portakallı Soda",
+    "kategori": "serinleticiler",
+    "fiyat": 155,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 30,
+    "ad": "Mango Smoothie",
+    "kategori": "serinleticiler",
+    "fiyat": 165,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 31,
+    "ad": "Çilek Smoothie",
+    "kategori": "serinleticiler",
+    "fiyat": 175,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 32,
+    "ad": "Berry Cooler",
+    "kategori": "serinleticiler",
+    "fiyat": 190,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 33,
+    "ad": "Tropik Mocktail",
+    "kategori": "serinleticiler",
+    "fiyat": 200,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 34,
+    "ad": "Soda",
+    "kategori": "serinleticiler",
+    "fiyat": 210,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 35,
+    "ad": "Serpme Kahvaltı",
+    "kategori": "kahvalti",
+    "fiyat": 140,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 36,
+    "ad": "Kahvaltı Tabağı",
+    "kategori": "kahvalti",
+    "fiyat": 150,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 37,
+    "ad": "Menemen",
+    "kategori": "kahvalti",
+    "fiyat": 165,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 38,
+    "ad": "Kaşarlı Omlet",
+    "kategori": "kahvalti",
+    "fiyat": 175,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 39,
+    "ad": "Mantarlı Omlet",
+    "kategori": "kahvalti",
+    "fiyat": 185,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 40,
+    "ad": "Sahanda Yumurta",
+    "kategori": "kahvalti",
+    "fiyat": 195,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 41,
+    "ad": "Avokadolu Tost",
+    "kategori": "kahvalti",
+    "fiyat": 205,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 42,
+    "ad": "Peynirli Tost",
+    "kategori": "kahvalti",
+    "fiyat": 220,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 43,
+    "ad": "Granola Kasesi",
+    "kategori": "kahvalti",
+    "fiyat": 230,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 44,
+    "ad": "Tavuklu Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 160,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 45,
+    "ad": "Ton Balıklı Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 170,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 46,
+    "ad": "Mozzarella Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 180,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 47,
+    "ad": "Hindi Füme Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 195,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 48,
+    "ad": "Sebzeli Wrap",
+    "kategori": "sandvicler",
+    "fiyat": 205,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 49,
+    "ad": "Tavuklu Wrap",
+    "kategori": "sandvicler",
+    "fiyat": 215,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 50,
+    "ad": "Kulüp Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 225,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 51,
+    "ad": "Pesto Sandviç",
+    "kategori": "sandvicler",
+    "fiyat": 235,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 52,
+    "ad": "Sezar Salata",
+    "kategori": "salatalar",
+    "fiyat": 180,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 53,
+    "ad": "Akdeniz Salata",
+    "kategori": "salatalar",
+    "fiyat": 190,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 54,
+    "ad": "Roka Salatası",
+    "kategori": "salatalar",
+    "fiyat": 200,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 55,
+    "ad": "Ton Balıklı Salata",
+    "kategori": "salatalar",
+    "fiyat": 210,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 56,
+    "ad": "Kinoa Salatası",
+    "kategori": "salatalar",
+    "fiyat": 225,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 57,
+    "ad": "Tavuklu Salata",
+    "kategori": "salatalar",
+    "fiyat": 235,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 58,
+    "ad": "Hellim Salatası",
+    "kategori": "salatalar",
+    "fiyat": 245,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 59,
+    "ad": "Mevsim Salatası",
+    "kategori": "salatalar",
+    "fiyat": 255,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 60,
+    "ad": "San Sebastian",
+    "kategori": "tatlilar",
+    "fiyat": 200,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 61,
+    "ad": "Tiramisu",
+    "kategori": "tatlilar",
+    "fiyat": 210,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 62,
+    "ad": "Brownie",
+    "kategori": "tatlilar",
+    "fiyat": 220,
+    "aciklama": "Bitter çikolatalı, yumuşak merkezli kek.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 63,
+    "ad": "Cheesecake",
+    "kategori": "tatlilar",
+    "fiyat": 230,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 66,
+    "ad": "Sufle",
+    "kategori": "tatlilar",
+    "fiyat": 265,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 67,
+    "ad": "Cookie",
+    "kategori": "tatlilar",
+    "fiyat": 275,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 68,
+    "ad": "Limonlu Tart",
+    "kategori": "tatlilar",
+    "fiyat": 285,
+    "aciklama": "Limon kremalı kıtır tart.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 69,
+    "ad": "Patates Kızartması",
+    "kategori": "atistirmaliklar",
+    "fiyat": 215,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 70,
+    "ad": "Baharatlı Patates",
+    "kategori": "atistirmaliklar",
+    "fiyat": 230,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 71,
+    "ad": "Mozzarella Sticks",
+    "kategori": "atistirmaliklar",
+    "fiyat": 240,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 72,
+    "ad": "Soğan Halkası",
+    "kategori": "atistirmaliklar",
+    "fiyat": 250,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 73,
+    "ad": "Nachos",
+    "kategori": "atistirmaliklar",
+    "fiyat": 260,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 74,
+    "ad": "Mini Pizza",
+    "kategori": "atistirmaliklar",
+    "fiyat": 270,
+    "aciklama": "",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 75,
+    "ad": "Humus Tabağı",
+    "kategori": "atistirmaliklar",
+    "fiyat": 285,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 76,
+    "ad": "Peynir Tabağı",
+    "kategori": "atistirmaliklar",
+    "fiyat": 295,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 77,
+    "ad": "Vanilyalı Dondurma",
+    "kategori": "dondurma",
+    "fiyat": 235,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 78,
+    "ad": "Çikolatalı Dondurma",
+    "kategori": "dondurma",
+    "fiyat": 245,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 79,
+    "ad": "Çilekli Dondurma",
+    "kategori": "dondurma",
+    "fiyat": 260,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 80,
+    "ad": "Mango Sorbe",
+    "kategori": "dondurma",
+    "fiyat": 270,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 81,
+    "ad": "Limon Sorbe",
+    "kategori": "dondurma",
+    "fiyat": 280,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 82,
+    "ad": "Karışık Kup",
+    "kategori": "dondurma",
+    "fiyat": 290,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 83,
+    "ad": "Meyveli Kup",
+    "kategori": "dondurma",
+    "fiyat": 300,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 84,
+    "ad": "Çikolatalı Kup",
+    "kategori": "dondurma",
+    "fiyat": 315,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 85,
+    "ad": "Efes Pilsen",
+    "kategori": "biralar",
+    "fiyat": 190,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 86,
+    "ad": "Tuborg Gold",
+    "kategori": "biralar",
+    "fiyat": 195,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 87,
+    "ad": "Corona",
+    "kategori": "biralar",
+    "fiyat": 260,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 88,
+    "ad": "Bomonti Filtresiz",
+    "kategori": "biralar",
+    "fiyat": 215,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 89,
+    "ad": "Heineken",
+    "kategori": "biralar",
+    "fiyat": 250,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 90,
+    "ad": "Miller",
+    "kategori": "biralar",
+    "fiyat": 245,
+    "aciklama": "Soğuk servis edilir.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 91,
+    "ad": "Mojito",
+    "kategori": "kokteyller",
+    "fiyat": 340,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 92,
+    "ad": "Margarita",
+    "kategori": "kokteyller",
+    "fiyat": 360,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 93,
+    "ad": "Aperol Spritz",
+    "kategori": "kokteyller",
+    "fiyat": 390,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 94,
+    "ad": "Piña Colada",
+    "kategori": "kokteyller",
+    "fiyat": 375,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 95,
+    "ad": "Cosmopolitan",
+    "kategori": "kokteyller",
+    "fiyat": 365,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 96,
+    "ad": "Espresso Martini",
+    "kategori": "kokteyller",
+    "fiyat": 395,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 97,
+    "ad": "Kırmızı Şarap (Kadeh)",
+    "kategori": "saraplar",
+    "fiyat": 310,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 98,
+    "ad": "Beyaz Şarap (Kadeh)",
+    "kategori": "saraplar",
+    "fiyat": 310,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 99,
+    "ad": "Roze Şarap (Kadeh)",
+    "kategori": "saraplar",
+    "fiyat": 320,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 100,
+    "ad": "Köpüklü Şarap (Kadeh)",
+    "kategori": "saraplar",
+    "fiyat": 360,
+    "aciklama": "",
+    "vejetaryen": true,
+    "stokta": true
+  }
+]
