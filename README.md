@@ -7,11 +7,11 @@
 - Ödev No: 2
 - Ödev Adı: Kafe Sipariş Sistemi
 - Öğrenci Adı Soyadı: Sude Etyemez
-- Öğrenci No: 26053006
+- Öğrenci No: 260053006
 - Program: Bilgisayar Programcılığı
 - GitHub Kullanıcı Adı: sude0770
-- GitHub Repo Linki: https://github.com/sude0770/bpr103-odev2-api-26053006, https://github.com/sude0770/bpr103-odev2-web-26053006
-- Yayın Adresi (Ön Yüz): https://sude0770.github.io/bpr103-odev2-web-26053006/
+- GitHub Repo Linki: https://github.com/sude0770/bpr103-odev2-api-260053006, https://github.com/sude0770/bpr103-odev2-web-260053006
+- Yayın Adresi (Ön Yüz): https://sude0770.github.io/bpr103-odev2-web-260053006/
 - API Adresi: http://localhost:3000 (yerel)
 
 ## Golden Hour • Geliştirme sürümü
