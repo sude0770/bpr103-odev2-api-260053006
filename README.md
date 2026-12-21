@@ -17,7 +17,7 @@
 ## Golden Hour • Geliştirme sürümü
 
 Node.js 24 ile iki depoda ayrı terminallerde `npm ci` ve `npm run dev` çalıştırın.
-İlk çalışmada API ve tarayıcıda menü inceleme hazırlanmıştır. Sipariş ve yönetim çalışmaları sürüyor.
+Menü sorguları, ürün işlemleri ve sipariş yolları hazırlanmıştır. Yönetim ekranı ve yayın çalışmaları sürüyor.
 Yayın adresleri hedeftir. Ödev 1 menüsü ve tasarımı temel alınarak dönüşüm, kodlama ve testlerde ChatGPT kullanıldı.
 
 Menüdeki 98 ad ve fiyat ilk projeden gelir. Stok, açıklama ve vejetaryen bilgileri eğitim amaçlı örneklerdir. Test komutu `npm test`.
@@ -34,3 +34,14 @@ API ana sayfasında konsoldan deneyin.
 ```js
 fetch('/api/urunler?kategori=sicak-kahveler&ara=espresso&stokta=true&vejetaryen=true&enFazlaFiyat=80&sirala=fiyat-azalan').then(r=>r.json()).then(console.log)
 ```
+
+## Ürün ve sipariş işlemleri
+
+- `POST /api/urunler`: altı zorunlu ürün alanı; geçersiz değerlerin tümü ayrıntılar listesinde döner.
+- `PUT /api/urunler/:id`, `DELETE /api/urunler/:id`: var olan ürünü değiştirir veya siler.
+- `POST /api/siparisler`: örnek gövde `{"masaNo":12,"kalemler":[{"urunId":1,"adet":2}]}`. Fiyatı sunucu hesaplar.
+- `GET /api/siparisler`, `GET /api/siparisler/:id`: liste ve takip. İsteğe bağlı `?durum=hazir` filtresi.
+- `PUT /api/siparisler/:id`: hazırlanan sipariş hazır, hazır sipariş teslim edildi olabilir.
+- `DELETE /api/siparisler/:id`: yalnızca hazırlanan siparişler iptal edilir.
+
+`npm test` komutu geçersiz gövdeyi, fiyatın sunucuda hesaplanmasını, ürün değişince eski fiyatların korunmasını ve durum geçişlerini test eder. Test verileri geçici dizinde tutulur; asıl menü ve sipariş dosyaları değişmez.
