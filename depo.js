@@ -1,6 +1,10 @@
 import { readFile, writeFile } from "node:fs/promises";
-const menu = new URL("./urunler.json", import.meta.url);
-const siparis = new URL("./siparisler.json", import.meta.url);
+import { join } from "node:path";
+function dosya(ad) {
+  return process.env.VERI_DIZINI ? join(process.env.VERI_DIZINI, ad) : new URL("./" + ad, import.meta.url);
+}
+const menu = dosya("urunler.json");
+const siparis = dosya("siparisler.json");
 async function oku(adres) {
   const metin = await readFile(adres, "utf8");
   return JSON.parse(metin);
