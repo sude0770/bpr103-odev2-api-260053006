@@ -1,3 +1,4 @@
+import { sirali } from "./sira.js";
 import express from "express";
 import cors from "cors";
 import { urunleriOku, urunleriYaz, siparisleriOku, siparisleriYaz } from "./depo.js";
@@ -59,7 +60,7 @@ function urunOlustur(id, govde) {
   };
 }
 
-app.post("/api/urunler", async (req, res) => {
+app.post("/api/urunler", sirali(async (req, res) => {
   const govde = req.body || {};
   const ayrintilar = urunDenetle(govde);
   if (ayrintilar.length) return res.status(400).json({ hata: "Ürün bilgilerini kontrol edin.", ayrintilar });
@@ -68,9 +69,9 @@ app.post("/api/urunler", async (req, res) => {
   liste.push(urun);
   await urunleriYaz(liste);
   res.status(201).json(urun);
-});
+}));
 
-app.put("/api/urunler/:id", async (req, res) => {
+app.put("/api/urunler/:id", sirali(async (req, res) => {
   if (!idGecerli(req.params.id)) return res.status(400).json({ hata: "Ürün numarasını kontrol edin." });
   const liste = await urunleriOku();
   const sira = liste.findIndex(u => u.id === Number(req.params.id));
@@ -81,9 +82,9 @@ app.put("/api/urunler/:id", async (req, res) => {
   liste[sira] = urunOlustur(liste[sira].id, govde);
   await urunleriYaz(liste);
   res.json(liste[sira]);
-});
+}));
 
-app.delete("/api/urunler/:id", async (req, res) => {
+app.delete("/api/urunler/:id", sirali(async (req, res) => {
   if (!idGecerli(req.params.id)) return res.status(400).json({ hata: "Ürün numarasını kontrol edin." });
   const liste = await urunleriOku();
   const sira = liste.findIndex(u => u.id === Number(req.params.id));
@@ -91,7 +92,7 @@ app.delete("/api/urunler/:id", async (req, res) => {
   liste.splice(sira, 1);
   await urunleriYaz(liste);
   res.status(204).end();
-});
+}));
 
 app.get("/api/siparisler", async (req, res) => {
   const { durum } = req.query;
@@ -109,7 +110,7 @@ app.get("/api/siparisler/:id", async (req, res) => {
   res.json(siparis);
 });
 
-app.post("/api/siparisler", async (req, res) => {
+app.post("/api/siparisler", sirali(async (req, res) => {
   const govde = req.body || {};
   const urunler = await urunleriOku();
   const ayrintilar = siparisDenetle(govde, urunler);
@@ -131,9 +132,9 @@ app.post("/api/siparisler", async (req, res) => {
   liste.push(siparis);
   await siparisleriYaz(liste);
   res.status(201).json(siparis);
-});
+}));
 
-app.put("/api/siparisler/:id", async (req, res) => {
+app.put("/api/siparisler/:id", sirali(async (req, res) => {
   if (!idGecerli(req.params.id)) return res.status(400).json({ hata: "Sipariş numarasını kontrol edin." });
   const liste = await siparisleriOku();
   const siparis = liste.find(s => s.id === Number(req.params.id));
@@ -146,9 +147,9 @@ app.put("/api/siparisler/:id", async (req, res) => {
   siparis.durum = sonraki;
   await siparisleriYaz(liste);
   res.json(siparis);
-});
+}));
 
-app.delete("/api/siparisler/:id", async (req, res) => {
+app.delete("/api/siparisler/:id", sirali(async (req, res) => {
   if (!idGecerli(req.params.id)) return res.status(400).json({ hata: "Sipariş numarasını kontrol edin." });
   const liste = await siparisleriOku();
   const sira = liste.findIndex(s => s.id === Number(req.params.id));
@@ -158,7 +159,7 @@ app.delete("/api/siparisler/:id", async (req, res) => {
   liste.splice(sira, 1);
   await siparisleriYaz(liste);
   res.status(204).end();
-});
+}));
 
 app.use((req, res) =>
   res.status(404).json({ hata: "Bu adres tanımlı değil." }),
