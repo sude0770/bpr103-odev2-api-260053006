@@ -12,7 +12,7 @@
 - GitHub Kullanıcı Adı: sude0770
 - GitHub Repo Linki: https://github.com/sude0770/bpr103-odev2-api-260053006, https://github.com/sude0770/bpr103-odev2-web-260053006
 - Yayın Adresi (Ön Yüz): https://sude0770.github.io/bpr103-odev2-web-260053006/
-- API Adresi: http://localhost:3000 (yerel)
+- API Adresi: https://bpr103-odev2-api-260053006.onrender.com
 
 Yerel kurulum için npm install ve npm run dev kullanılabilir. Render için render.yaml aynı dizinde npm ci ve npm start kullanır. Ücretsiz hizmetin geçici diski yeniden dağıtımda sıfırlanabilir. Yalnızca eğitim verisi kullanın. Bu örnekte yönetim için kimlik doğrulama yoktur.
 
